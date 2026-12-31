@@ -13,3 +13,13 @@ Live: https://happy-new-year-mu-one.vercel.app
 Cards are kept in a private Vercel Blob store connected to the Vercel project, and are set to delete after 60 days. The storage key lives in Vercel, not in this repository.
 
 To put changes online, run `vercel deploy --prod` in this folder.
+
+## Run it on your computer
+
+Needs Node 24. Nothing to install.
+
+```bash
+npm run dev
+```
+
+Then open http://localhost:8431. Cards made this way stay in memory and disappear when the server stops.
