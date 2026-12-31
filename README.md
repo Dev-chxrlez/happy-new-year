@@ -23,3 +23,9 @@ npm run dev
 ```
 
 Then open http://localhost:8431. Cards made this way stay in memory and disappear when the server stops.
+
+## Screenshots
+
+| Fireworks | Letter | Collage |
+|---|---|---|
+| ![Fireworks over Manila](docs/screenshots/3-fireworks.jpg) | ![Letter](docs/screenshots/5-letter.jpg) | ![Photo collage](docs/screenshots/6-collage.jpg) |
